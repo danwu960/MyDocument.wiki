@@ -12,5 +12,5 @@ On the srver side: restart the ssh server
 
 Access right to .ssh and keys
 * .ssh directory: 700 (drwx------)
-* public key (.pub file): 644 (-rw-r--r--)
+* public key (.pub file): 644 (-rw-r--r--) /600 (-rw-------)
 * private key (id_rsa): 600 (-rw-------)
