@@ -9,3 +9,8 @@ go to **/etc/ssh/sshd_config**
 
 On the srver side: restart the ssh server
 **sudo systemctl restart ssh**
+
+Access right to .ssh and keys
+* .ssh directory: 700 (drwx------)
+* public key (.pub file): 644 (-rw-r--r--)
+* private key (id_rsa): 600 (-rw-------)
