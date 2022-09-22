@@ -17,3 +17,6 @@ wifi.scan-rand-mac-address=no
 
 #save the file, and run
 sudo systemctl restart network-manager
+
+#check the device status
+sudo nmcli device status
