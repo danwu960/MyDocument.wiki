@@ -1,2 +1,19 @@
 server
 https://assets.ubuntu.com/v1/970a7d9d-ubuntu-server-guide-2022-09-08.pdf
+
+#problem with wired Ethernet unmanaged
+#edit /etc/NetworkManager/NetworkManager.conf
+[main]
+plugins=ifupdown,keyfile
+
+[ifupdown]
+managed=true
+
+[keyfile]
+unmanaged-devices=*,except:type:wifi,except:type:gsm,except:type:cdma,except:type:wwan,except:type:ethernet,except:type:vlan
+
+[device]
+wifi.scan-rand-mac-address=no
+
+#save the file, and run
+sudo systemctl restart network-manager
