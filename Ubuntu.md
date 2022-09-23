@@ -20,3 +20,6 @@ sudo systemctl restart network-manager
 
 #check the device status
 - sudo nmcli device status
+
+#keep the computer from sleeping
+- sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
