@@ -30,6 +30,8 @@ According to url below, install prerequisites
 - nvm use 10
 
 #install postgresql
+- https://www.postgresql.org/download/linux/ubuntu/
+
 #use postgresql
 - sudo -i -u postgres
 - psql
