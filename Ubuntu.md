@@ -16,10 +16,19 @@ unmanaged-devices=*,except:type:wifi,except:type:gsm,except:type:cdma,except:typ
 wifi.scan-rand-mac-address=no
 
 #save the file, and run
-sudo systemctl restart network-manager
+- sudo systemctl restart network-manager
 
 #check the device status
 - sudo nmcli device status
 
 #keep the computer from sleeping
 - sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
+
+#Set the global environment by editing file /etc/environment, one environment per line, reload the file by running
+ - source /etc/environment
+ - echo $variable_name
+
+#Local or user environment, Ubuntu page recommends editing ~/.profile; when bash is started as a login shell, Bash will prefer 
+~/.bash_profile; the third alternative is ~/.bashrc
+
+ 
