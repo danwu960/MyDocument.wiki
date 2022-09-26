@@ -10,7 +10,7 @@ According to url below, install prerequisites
 #add JAVA_HOME="/usr/lib/jvm/java-11-openjdk-amd64"
 - sudo update-alternatives --config java
 
-#install sbt
+#install sbt https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html
 - sudo apt-get update
 - sudo apt-get install apt-transport-https curl gnupg -yqq
 - echo "deb https://repo.scala-sbt.org/scalasbt/debian all main" | sudo tee /etc/apt/sources.list.d/sbt.list
