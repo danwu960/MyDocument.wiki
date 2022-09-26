@@ -1,6 +1,15 @@
 According to url below, install prerequisites
 - https://github.com/pelagios/recogito2
 
+#install java jdk
+- sudo apt update
+- sudo apt install default-jre
+- sudo apt install default-jdk
+#add JAVA_HOME variable into the system
+- sudo vi /etc/environment
+#add JAVA_HOME="/usr/lib/jvm/java-11-openjdk-amd64"
+- sudo update-alternatives --config java
+
 #install nvm
 - https://github.com/nvm-sh/nvm#install--update-script
 - curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
