@@ -45,8 +45,13 @@ According to url below, install prerequisites
 - echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 - sudo apt update
 - sudo apt install elasticsearch
+
 #configure elasticsearch
 - sudo vi /etc/elasticsearch/elasticsearch.yml
+
+#edit network.host: localhost
+#uncommon http.port:9300
+
 
 #install docker
 -  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
