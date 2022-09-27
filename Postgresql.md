@@ -9,3 +9,10 @@ postgres@recogito-1:~$ psql -c -U postgres -f /file-path-to-the-dump-sql/
 
 #login postgressql with username postgre
 sudo -i -u postgres
+
+#create users and databases needed for restoring, roles such as "recogito", "recogito_owner", "recogito_backup"
+- postgres@recogito:~$createuser recogito --interactive
+- postgres@recogito:~$createdb recogito
+
+#restor db
+psql --set ON_ERROR_STOP=on -d recogito -d /file-path-dump.sql
