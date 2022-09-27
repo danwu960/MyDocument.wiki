@@ -29,7 +29,7 @@ According to url below, install prerequisites
 - nvm install 10
 - nvm use 10
 
-#install postgresql
+#install postgresql 12
 - https://www.postgresql.org/download/linux/ubuntu/
 
 #use postgresql
@@ -42,7 +42,7 @@ According to url below, install prerequisites
 #install elasticsearch, change the version in repository link
 - https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-18-04
 - curl -fsSL https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
-- echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list
+- echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 - sudo apt update
 - sudo apt install elasticsearch
 #configure elasticsearch
