@@ -16,3 +16,7 @@ sudo -i -u postgres
 
 #restor db
 psql --set ON_ERROR_STOP=on -d recogito -d /file-path-dump.sql
+
+
+#connect to a database 
+-sudo -u recogito_owner psql recogito
