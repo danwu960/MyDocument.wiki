@@ -63,4 +63,5 @@ According to url below, install prerequisites
 #install nginx, and open ufw MAKE SURE OPEN SSH port 22!
 
 #build bocker image with Dockerfile downloaded in recogito, go to recogito directory
+- modify volume/source files to relative path using .
 -  sudo docker build -t recogito-master-2021-01-21 . (this name should be identical with the image definition in Dockerfile, the last dot is very important indicating the DOCKERFILE path)
