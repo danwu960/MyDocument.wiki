@@ -28,4 +28,7 @@
 * unzip the file and put the folder under /var/www/omeka/modules
 * go to the omeka admin page and install the module there
 
+#change the maxfile limits
+-  to to /etc/pho/version/apache2/php.ini and change the number in max_file_uploads
+
 
