@@ -19,7 +19,8 @@
 
 #restart the apache2 service
 * sudo service apache2 restart
-
+#create a user
+CREATE USER 'username'@'host' IDENTIFIED WITH  BY 'password';
 
 ## start mysql
 - sudo mysql
