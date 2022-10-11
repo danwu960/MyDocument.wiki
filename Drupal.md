@@ -21,4 +21,5 @@
 * sudo service apache2 restart
 
 
-
+## start mysql
+- sudo mysql
