@@ -20,4 +20,4 @@ Access right to .ssh and keys
 
 
 #use ssh map to the browser of the remote server
-- ssh -L 8080:localhost:<port> <user>@<server>
+- ssh -L 8080:localhost:[port] [user]\@[server]
