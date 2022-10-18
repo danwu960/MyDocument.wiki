@@ -17,3 +17,7 @@ Access right to .ssh and keys
 
 #Generate self-signed certificate
  - https://stackoverflow.com/questions/10175812/how-to-generate-a-self-signed-ssl-certificate-using-openssl
+
+
+#use ssh map to the browser of the remote server
+- ssh -L 8080:localhost:<port> <user>@<server>
