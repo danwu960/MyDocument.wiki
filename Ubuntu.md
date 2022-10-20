@@ -109,12 +109,3 @@ wifi.scan-rand-mac-address=no
 
 #list all users
 - cut -d: -f1 /etc/group
-
-#list all groups
-- crontab -l
-
-#Service
-- chkconfig --list
-
-#list all services
-- chkconfig --list | grep on
