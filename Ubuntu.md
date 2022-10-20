@@ -112,3 +112,7 @@ wifi.scan-rand-mac-address=no
 
 #check nr of cpus
 - lscpu; - nproc; -/proc/cpuinfo
+
+#open port on Ubuntu
+- sudo iptables -A INPUT -p tcp --dport 80 -j ACCEPT
+- sudo apt-get install iptables-persistent
