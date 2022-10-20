@@ -109,3 +109,6 @@ wifi.scan-rand-mac-address=no
 
 #list all users
 - cut -d: -f1 /etc/group
+
+#check nr of cpus
+- lscpu; - nproc; -/proc/cpuinfo
