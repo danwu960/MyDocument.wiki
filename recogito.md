@@ -7,7 +7,7 @@ According to url below, install prerequisites
 - sudo apt install default-jdk
 #add JAVA_HOME variable into the system
 - sudo vi /etc/environment
-#add JAVA_HOME="/usr/lib/jvm/java-11-openjdk-amd64"
+#add JAVA_HOME="/usr/lib/jvm/java-11-openjdk-amd64" and save the file, run source /etc/environment, check by "echo $JAVA_HOME"
 - sudo update-alternatives --config java
 
 #install sbt https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html
