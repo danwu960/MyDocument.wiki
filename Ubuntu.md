@@ -31,4 +31,90 @@ wifi.scan-rand-mac-address=no
 #Local or user environment, Ubuntu page recommends editing ~/.profile; when bash is started as a login shell, Bash will prefer 
 ~/.bash_profile; the third alternative is ~/.bashrc
 
- 
+#system infomration #kernel/operating system/CPU info in brief.
+- head -n 1 /etc/issue
+
+#see the ubuntu version,same to
+- cat /etc/issue
+
+#hostname
+- lspci -tv
+
+#list all PCI devices
+- lsusb -tv
+
+#list all USB devices
+- lsmod
+
+#list loaded kernel modes
+- env
+
+#environment variable, Resources
+- free -m
+
+#see the usage of memory and swap
+- df -h
+
+#the usage of partitions
+- du -sh
+
+#see the size of the directory in M.
+- grep MemTotal /proc/meminfo
+
+#total size of RAM
+- grep MemFree /proc/meminfo
+
+#system running time,users,load average
+- cat /proc/loadavg
+
+#load average, Disk and Partition
+
+- mount | column -t
+
+#mount info about partitions
+- fdisk -l
+
+#list all partitions,need root permission
+- swapon -s
+
+#list all swap partitions
+- hdparm -i /dev/sda
+
+#Network
+- ifconfig
+
+#list IP informations
+- route -n
+
+#list route tables
+- netstat -lntp
+
+#list listening ports
+- netstat -antp
+
+#Process
+ - ps -ef
+
+#list all processes
+- top
+
+#list processes and usage of system resource
+- id username
+
+#list the user info.
+- last
+
+#list login record
+- cut -d: -f1 /etc/passwd
+
+#list all users
+- cut -d: -f1 /etc/group
+
+#list all groups
+- crontab -l
+
+#Service
+- chkconfig --list
+
+#list all services
+- chkconfig --list | grep on
