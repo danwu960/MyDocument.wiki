@@ -36,7 +36,7 @@ According to url below, install prerequisites
 - sudo -i -u postgres
 - psql
 - \q (and then exit with 'quite')
-- createdb recogito
+- create user <username> with (option) password 'thepassword' createdb;
 - 
 
 #install elasticsearch, change the version in repository link
