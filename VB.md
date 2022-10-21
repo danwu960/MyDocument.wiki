@@ -7,3 +7,7 @@
 
 #reference
 - https://askubuntu.com/questions/161759/how-to-access-a-shared-folder-in-virtualbox
+
+#change the storage size
+- go to the place of the vb storge file e.g. ~/'VirtualBox VMs'/vm-name/**.vdi
+- VBoxManage modifyhd ubuntu18.vdi --resize 30000[size wished]
