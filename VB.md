@@ -3,7 +3,7 @@
 
 #on the VM terminal
 - mkdir /home/<user>/vboxshare
-- sudo mount -t vboxsf sharename /home/<user>/vboxshare 
+- sudo mount -t vboxsf <thesharedfoldername> /home/<user>/vboxshare 
 
 #reference
 - https://askubuntu.com/questions/161759/how-to-access-a-shared-folder-in-virtualbox
