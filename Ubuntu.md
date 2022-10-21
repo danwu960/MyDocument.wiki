@@ -1,7 +1,7 @@
-server
+**server**
 - https://assets.ubuntu.com/v1/970a7d9d-ubuntu-server-guide-2022-09-08.pdf
-
-#problem with wired Ethernet unmanaged
+***
+**#problem with wired Ethernet unmanaged**
 #edit /etc/NetworkManager/NetworkManager.conf
 [main]
 plugins=ifupdown,keyfile
@@ -18,17 +18,19 @@ wifi.scan-rand-mac-address=no
 #save the file, and run
 - sudo systemctl restart network-manager
 
+***
+
 #check the device status
 - sudo nmcli device status
 
 #keep the computer from sleeping
 - sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
 
-#Set the global environment by editing file /etc/environment, one environment per line, reload the file by running
+**#Set the global environment** by editing file /etc/environment, one environment per line, reload the file by running
  - source /etc/environment
  - echo $variable_name
 
-#Local or user environment, Ubuntu page recommends editing ~/.profile; when bash is started as a login shell, Bash will prefer 
+**#Local or user environment**, Ubuntu page recommends editing ~/.profile; when bash is started as a login shell, Bash will prefer 
 ~/.bash_profile; the third alternative is ~/.bashrc
 
 #system infomration #kernel/operating system/CPU info in brief.
@@ -116,3 +118,8 @@ wifi.scan-rand-mac-address=no
 #open port on Ubuntu
 - sudo iptables -A INPUT -p tcp --dport 80 -j ACCEPT
 - sudo apt-get install iptables-persistent
+
+****
+#find things on Ubuntu
+- find / -name "somthing*" 2>/dev/null #the last part silence the permission errors
+- find / -iname "*something*txt" 2>/dev/null #iname for the case insensitive search
