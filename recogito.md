@@ -29,9 +29,12 @@ According to url below, install prerequisites
 - nvm install 10
 - nvm use 10
 
-#install postgresql 12
-- https://www.postgresql.org/download/linux/ubuntu/
-
+#install postgresql9.6
+- https://wiki.postgresql.org/wiki/Apt
+- curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/apt.postgresql.org.gpg >/dev/null
+- sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
+- sudo apt update
+- sudo apt install postgresql-9.6
 #use postgresql, different distribution of postgresql the syntax varies
 - sudo -i -u postgres
 - psql
