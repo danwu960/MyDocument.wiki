@@ -39,9 +39,9 @@ According to url below, install prerequisites
 - sudo -i -u postgres
 - psql
 - \q (and then exit with 'quite')
-- create user <username> with (option) password 'thepassword' createdb;
-- create database <dbname>;
-- grant <all> on database <databasename> to <username>;
+- create user \<username\> with (option) password 'thepassword' createdb;
+- create database \<dbname\>;
+- grant \<all\> on database \<databasename\> to \<username\>;
  
 #install elasticsearch, change the version in repository link
 - https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-18-04
