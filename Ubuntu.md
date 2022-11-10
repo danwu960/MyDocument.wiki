@@ -82,7 +82,7 @@ wifi.scan-rand-mac-address=no
 #list all swap partitions
 - hdparm -i /dev/sda
 
-#Network
+#**Network**
 - ifconfig
 
 #list IP informations
@@ -93,6 +93,9 @@ wifi.scan-rand-mac-address=no
 
 #list listening ports
 - netstat -antp
+
+#check port usage
+-  netstat -peanut 
 
 #Process
  - ps -ef
