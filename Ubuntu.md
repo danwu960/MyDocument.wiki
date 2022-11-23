@@ -126,3 +126,12 @@ wifi.scan-rand-mac-address=no
 #find things on Ubuntu
 - find / -name "somthing*" 2>/dev/null #the last part silence the permission errors
 - find / -iname "*something*txt" 2>/dev/null #iname for the case insensitive search
+
+****
+****
+#https://stackoverflow.com/questions/50249002/docker-still-show-the-version-after-after-its-purge
+#delete packages from Ubuntu, after apt-get purge and still trace of the software are left
+- whereis docker
+#when the files showed after the above command, use
+- dpkg -S /path/to/the/file
+#when the package is shown, use apt-get purge to remove it
