@@ -77,3 +77,6 @@ According to url below, install prerequisites
 - modigy application.conf, change the DB connection url
 
 -  sudo docker build -t recogito-master-2021-01-21 . (this name should be identical with the image definition in Dockerfile, the last dot is very important indicating the DOCKERFILE path)
+
+- system backup and maintain
+https://github.com/pelagios/recogito2/tree/main/ops/backup
