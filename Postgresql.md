@@ -1,4 +1,4 @@
-postgres@recogito-1:~$ psql -c -U postgres -f /file-path-to-the-dump-sql/
+`postgres@recogito-1:~$ psql -c -U postgres -f /file-path-to-the-dump-sql/`
 
 #-U username
 #-f file-path
@@ -8,15 +8,20 @@ postgres@recogito-1:~$ psql -c -U postgres -f /file-path-to-the-dump-sql/
 - https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20-04
 
 #login postgressql with username postgre
-sudo -i -u postgres
+
+`sudo -i -u postgres`
 
 #create users and databases needed for restoring, roles such as "recogito", "recogito_owner", "recogito_backup"
-- postgres@recogito:~$createuser recogito --interactive
-- postgres@recogito:~$createdb recogito
+
+`- postgres@recogito:~$createuser recogito --interactive`
+`- postgres@recogito:~$createdb recogito`
 
 #restor db
-psql --set ON_ERROR_STOP=on -d recogito -d /file-path-dump.sql
+
+`psql --set ON_ERROR_STOP=on -d recogito -d /file-path-dump.sql`
 
 
 #connect to a database 
--sudo -u recogito_owner psql recogito
+
+`-sudo -u recogito_owner psql recogito`
+
