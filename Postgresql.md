@@ -20,7 +20,7 @@
 
 #restor db
 
-`psql --set ON_ERROR_STOP=on -d recogito -d /file-path-dump.sql`
+`psql -U postgres --set ON_ERROR_STOP=on -d recogito -f /file-path-dump.sql`
 
 
 #connect to a database 
