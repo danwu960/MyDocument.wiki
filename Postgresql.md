@@ -13,7 +13,9 @@
 
 #create users and databases needed for restoring, roles such as "recogito", "recogito_owner", "recogito_backup"
 
-`- postgres@recogito:~$createuser recogito --interactive`
+`- postgres@recogito:~$createuser recogito_owner with createdb;`
+`- postgres@recogito:~$alter role recogito_owner with password ' ';`
+`- postgres@recogito:~$grant all privileges on database recogito to recogito_owner;`
 `- postgres@recogito:~$createdb recogito`
 
 #restor db
