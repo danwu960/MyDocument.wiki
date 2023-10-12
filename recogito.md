@@ -72,7 +72,7 @@ According to url below, install prerequisites
 #install nginx, and open ufw MAKE SURE OPEN SSH port 22!
 - configure server
 
-#build bocker image with Dockerfile downloaded in recogito, go to recogito directory
+#build docker image with Dockerfile downloaded in recogito, go to recogito directory
 - modify docker-compose.yml, volume/source files to relative path using .
 - modigy application.conf, change the DB connection url
 
